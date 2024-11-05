@@ -9,7 +9,7 @@ It is recommended to `include` this API to avoid an additional download by playe
 In your repositories block, paste:
 ```groovy
     maven {
-        name = 'Bundle Weight, There's More!'
+        name = "Bundle Weight, There's More!"
         url = 'https://dl.cloudsmith.io/public/thomasglasser/bundleweight/maven/'
         content {
             includeGroupAndSubgroups("dev.thomasglasser.bundleweight")
