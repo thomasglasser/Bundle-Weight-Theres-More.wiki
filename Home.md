@@ -2,7 +2,7 @@
 When using the `/give` command or functions to add an item to the inventory, set the `bundleweight:bundle_weight` component to a fraction with a `numerator` and `denominator` field. Voila! That item will now occupy that much of a bundle's capacity when inside.
 
 ### For Mod Developers
-Upon registration, add the `bundleweight:bundle_weight` component to your item's default components. Voila! Your item will now occupy that much of a bundle's capacity when inside by default.
+Upon registration, add the `bundleweight:bundle_weight` component to your item's default components. Voila! Your item will now occupy that much of a bundle's capacity when inside.
 
 It is recommended to `include` this API to avoid an additional download by players. This can be done with the `include` keyword on Fabric/Quilt and the [Jar-In-Jar](https://docs.neoforged.net/neogradle/docs/dependencies/jarinjar/) system on NeoForge.
 
