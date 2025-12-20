@@ -11,7 +11,7 @@ In your repositories block, paste:
     exclusiveContent {
         forRepository {
             maven {
-                name = 'Bundle Weight, There's More!'
+                name = "Bundle Weight, There's More!"
                 url = 'https://dl.cloudsmith.io/public/thomasglasser/bundleweight/maven/'
             }
         }
