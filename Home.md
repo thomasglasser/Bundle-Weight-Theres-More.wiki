@@ -1,5 +1,5 @@
 ### For Players and Map Makers
-When using the `/give` command or functions to add an item to the inventory, set the `bundleweight:bundle_weight` component to a fraction with a `numerator` and `denominator` field. Voila! That item will now occupy that much of a bundle's capacity when inside.
+When using the `/give` command or functions to add an item to the inventory, set the `bundleweight:bundle_weight` component to a decimal less than 1 or a fraction with a `numerator` and `denominator` field. Voila! That item will now occupy that much of a bundle's capacity when inside.
 
 ### For Mod Developers
 Upon registration, add the `bundleweight:bundle_weight` component to your item's default components. Voila! Your item will now occupy that much of a bundle's capacity when inside.
