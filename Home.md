@@ -7,6 +7,22 @@ Upon registration, add the `bundleweight:bundle_weight` component to your item's
 It is recommended to `include` this API to avoid an additional download by players. This can be done with the `include` keyword on Fabric/Quilt and the [Jar-In-Jar](https://docs.neoforged.net/neogradle/docs/dependencies/jarinjar/) system on NeoForge.
 
 In your repositories block, paste:
+> For versions 3.1.1 and above
+```groovy
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "TommyLib and Bundle Weight, There's More!"
+                url = 'https://maven.thomasglasser.dev/releasess/'
+            }
+        }
+        filter {
+            includeGroupAndSubgroups("dev.thomasglasser.tommylib")
+            includeGroupAndSubgroups("dev.thomasglasser.bundleweight")
+        }
+    }
+```
+> For other versions
 ```groovy
     exclusiveContent {
         forRepository {
